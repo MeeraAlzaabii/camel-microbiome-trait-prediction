@@ -1,0 +1,6 @@
+file	url	description
+CamCovs.tsv	https://raw.githubusercontent.com/mubar003/Camel_microbiome_paper/50ddb37a75760bde7ab2b74719840f731bfcd554/CamCovs.tsv	MAG x camel relative mapped depth
+CamBCovs.tsv	https://raw.githubusercontent.com/mubar003/Camel_microbiome_paper/50ddb37a75760bde7ab2b74719840f731bfcd554/CamBCovs.tsv	MAG x camel fraction of genome covered
+prokaryote_summary.csv	https://raw.githubusercontent.com/mubar003/Camel_microbiome_paper/50ddb37a75760bde7ab2b74719840f731bfcd554/prokaryote_summary.csv	GTDB taxonomy per MAG (tab-separated)
+genera_maybe_K2837.reps	https://raw.githubusercontent.com/mubar003/Camel_microbiome_paper/50ddb37a75760bde7ab2b74719840f731bfcd554/genera_maybe_K2837.reps	genus clusters of MAGs
+Metadata_V2_GAA_FM.tsv	https://raw.githubusercontent.com/mubar003/Camel_microbiome_paper/50ddb37a75760bde7ab2b74719840f731bfcd554/Metadata_V2_GAA_FM.tsv	camel phenotypes and herd IDs
