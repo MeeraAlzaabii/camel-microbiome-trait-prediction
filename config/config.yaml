@@ -1,0 +1,11 @@
+####Analysis settings read by notebooks/camel-microbiome.ipynb.
+#Paths are relative to the project folder (the one containing pixi.toml).
+
+data_dir: data/raw                    # filled by: pixi run download
+metadata_file: Metadata_V2_GAA_FM.tsv # authors' original metadata file
+tables_dir: results/tables
+figures_dir: results/figures
+
+seed: 20260926
+n_splits: 5          #herd-held-out cross-validation folds
+quick_test: false    #true = fast check (1 repeat, few permutations) -- false = full analysis
